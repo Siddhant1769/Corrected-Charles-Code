@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+// First class, Fish. Prints to screen.
+class Fish {
+public:
+    string name;
+    void swim() {
+        cout << name << " is swimming in the ocean." << endl;
+    }
+};
+
+// Second class, Diver. Prints to screen.
+class Diver {
+public:
+    string diverName;
+    void dive() {
+        cout << diverName << " is diving in the ocean." << endl;
+    }
+};
+
+int main() {
+    Fish f;
+    f.name = "Tiger Shark";
+    f.swim();
+
+    Diver d;
+    d.diverName = "Brandon";
+    d.dive();
+
+    return 0;
+}
